@@ -118,6 +118,12 @@
 .receipt-image-close svg{width:20px;height:20px}
 @media(max-width:480px){.transaction-layout{grid-template-columns:1fr;gap:11px;max-height:60vh}.transaction-type-tabs,.transaction-account,.transaction-amount,.transaction-note,.transaction-name,.transaction-tools,#receipt-preview{grid-column:1}.transaction-datetime{grid-template-columns:1fr 1fr}.transaction-form-footer{flex-wrap:wrap}.transaction-form-footer button{flex:1 1 40%}.item-editor-row{grid-template-columns:minmax(0,1fr) 52px minmax(75px,.7fr) 30px;gap:5px}.item-editor-row .field-input{padding:8px 5px;font-size:10px}.settings-actions{align-items:stretch}.settings-actions .button{flex:1}}
 .group-date{padding:8px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg)}
+.expense-extremes{display:grid;grid-template-columns:1fr 1fr;gap:15px;margin:-2px 0 15px}
+.expense-extremes .panel{padding:14px 16px}
+.expense-extremes span{display:block;color:var(--muted);font-size:9px;font-weight:600;margin-bottom:6px}
+.expense-extremes strong{display:block;font-size:15px}
+.expense-extremes p{margin:5px 0 0;color:var(--text);font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:700px){.expense-extremes{grid-template-columns:1fr 1fr;gap:8px}.expense-extremes .panel{padding:12px 10px}.expense-extremes strong{font-size:12px}}
 .report-download{display:flex;flex-direction:column;align-items:flex-start;gap:5px}
 .report-download>span{color:var(--muted);font-size:9px;font-weight:600}
 @media(max-width:700px){.toolbar .report-download{grid-column:1/-1;grid-row:3;align-items:flex-start}}
