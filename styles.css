@@ -8,6 +8,7 @@
 :root{--green:#32cd32}
 .money-button.expense{background:var(--red)}
 .topbar{background:#0087fe;color:#fff;border-bottom-color:#0087fe}.topbar .breadcrumb span{color:#dceeff}.topbar .search-box{background:#fff;border-color:#fff;color:#718096}.topbar .icon-button{background:#ffffff20;border-color:#ffffff55;color:#fff}.topbar .avatar-button{background:#fff;color:#0087fe}
+.report-totals td{background:var(--bg);border-top:1px solid var(--line);font-weight:700}.report-totals td:last-child{text-align:right;white-space:nowrap}
 @media(max-width:700px){.transaction-actions{position:static;left:auto;right:auto;bottom:auto;z-index:auto;margin:0 0 13px}}
 @media(max-width:700px){.toolbar{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end}.toolbar .report-filter-field{display:grid;min-width:0}.toolbar .report-filter-field:nth-child(1){grid-column:1;grid-row:1}.toolbar .report-filter-field:nth-child(2){grid-column:2;grid-row:1}.toolbar .report-filter-field:nth-child(3){grid-column:1;grid-row:2}.toolbar .report-filter-field:nth-child(4){grid-column:2;grid-row:2}.toolbar .report-filter-field .field-input,.toolbar .report-filter-field .field-select{width:100%;min-width:0;flex:initial}.toolbar .report-reset{grid-column:3;grid-row:2;width:100%;height:38px;padding-inline:5px}}
 .brand-row{display:flex;align-items:center;justify-content:space-between}.brand-row .brand{min-width:0}.sidebar-close{display:none}
